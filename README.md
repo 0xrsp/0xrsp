@@ -10,5 +10,5 @@
 - PL design and compilers
 
 ### GitHub stats
-![GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=0xrsp&show_icons=true&theme=algolia&include_all_commits=true&count_private=true)
-![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=0xrsp&layout=compact&langs_count=8&theme=algolia)
+![GitHub stats](./profile/stats.svg)
+![Top Langs](./profile/top-langs.svg)
